@@ -9,7 +9,6 @@ Passionate about building scalable web applications, REST APIs,
 and AI-powered products using modern technologies.
 </p>
 
----
 
 ## 🚀 About Me
 
