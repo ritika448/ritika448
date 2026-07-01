@@ -19,8 +19,6 @@ and AI-powered products using modern technologies.
 - 📍 Indore, Madhya Pradesh
 - 📫 Email: ritikabhangade80@gmail.com
 
----
-
 ## 🌐 Connect With Me
 
 <p align="left">
@@ -36,8 +34,6 @@ src="https://skillicons.dev/icons?i=github"
 height="40" />
 </a>
 </p>
-
----
 
 ## 🛠️ Tech Stack
 
@@ -61,8 +57,6 @@ height="40" />
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,vercel" />
 </p>
 
----
-
 ## 📌 Featured Projects
 
 ### 🤖 AI Assisted Compiler & IDE
@@ -80,8 +74,6 @@ height="40" />
 - Responsive UI with React
 - Optimized API handling
 
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -96,8 +88,6 @@ height="40" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritika448&layout=compact&theme=tokyonight" />
 </p>
 
----
-
 ## 🏆 Achievements
 
 - Built scalable MERN stack applications
@@ -105,15 +95,11 @@ height="40" />
 - Strong understanding of REST APIs & System Design
 - Passionate about clean code and performance optimization
 
----
-
 ## 🔥 Contribution Graph
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ritika448&theme=tokyo-night" />
 </p>
-
----
 
 <h3 align="center">
 ⭐ “Code. Learn. Build. Repeat.”
